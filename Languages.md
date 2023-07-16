@@ -1,1 +1,1 @@
-[Français](https://github.com/SuperAtraction/Olop/wiki/Accueil)
+[Français](https://github.com/SuperAtraction/Olop/wiki/)
